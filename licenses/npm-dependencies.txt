@@ -395,16 +395,11 @@ unist-util-visit-parents@3.1.1 | development | MIT
   Package: https://www.npmjs.com/package/@docsearch/react/v/3.8.2
   Archive: https://registry.npmjs.org/@docsearch/react/-/react-3.8.2.tgz
   Integrity: sha512-xCRrJQlTt8N9GU0DG4ptwHRkfnSnD/YpdeaXe02iKfqs97TkZJv60yE+1eq/tjPcVnTW8dP5qLP7itifFVV5eg==
-@electron/asar@4.2.0 | runtime | MIT
+@electron/asar@4.3.4 | runtime | MIT
   Lockfile path: node_modules/@electron/asar
-  Package: https://www.npmjs.com/package/@electron/asar/v/4.2.0
-  Archive: https://registry.npmjs.org/@electron/asar/-/asar-4.2.0.tgz
-  Integrity: sha512-npW1NW5yy8EB9XY/vEw9sUdgmq0sJEhmSBb6bqyFOAw1CSkrhvAvO6QWlW8CdIMo8VN1lkdF345l/MeW0LrY0Q==
-commander@13.1.0 | runtime | MIT
-  Lockfile path: node_modules/@electron/asar/node_modules/commander
-  Package: https://www.npmjs.com/package/commander/v/13.1.0
-  Archive: https://registry.npmjs.org/commander/-/commander-13.1.0.tgz
-  Integrity: sha512-/rFeCpNJQbhSZjGVwO9RFV3xPqbnERS8MmIQzCtD/zl6gpJuV/bMLuN92oG3F7d8oDEHHRrujSXNUr8fpjntKw==
+  Package: https://www.npmjs.com/package/@electron/asar/v/4.3.4
+  Archive: https://registry.npmjs.org/@electron/asar/-/asar-4.3.4.tgz
+  Integrity: sha512-wMqBW59rlXFknVi29koZopvKlHBEOy2m48kHagjOGV+oQ8rxMjHmPvfdRVb0J+5j6eRHsoU0WotaBNCaepVLIA==
 @emnapi/core@1.11.2 | development, optional | MIT
   Lockfile path: node_modules/@emnapi/core
   Package: https://www.npmjs.com/package/@emnapi/core/v/1.11.2
@@ -555,11 +550,11 @@ commander@13.1.0 | runtime | MIT
   Package: https://www.npmjs.com/package/@fast-check/vitest/v/0.5.0
   Archive: https://registry.npmjs.org/@fast-check/vitest/-/vitest-0.5.0.tgz
   Integrity: sha512-Kgbj2smuq1P4OhGKuPATs5i2fAxNmGbJ/zSmTrzWhQSLUrHREbKWgv9WGbNUOXcx77q6joLVMmTygyXuwP2Bog==
-@google-automations/git-file-utils@3.2.1 | development | Apache-2.0
+@google-automations/git-file-utils@3.2.2 | development | Apache-2.0
   Lockfile path: node_modules/@google-automations/git-file-utils
-  Package: https://www.npmjs.com/package/@google-automations/git-file-utils/v/3.2.1
-  Archive: https://registry.npmjs.org/@google-automations/git-file-utils/-/git-file-utils-3.2.1.tgz
-  Integrity: sha512-LYOjAnGu/xtEkYYh6W3/1RmeK9HB/fV+xMe7nHc+WiDYrnxAJWBfcyUucoJtYS8XAhVUzNWrQvYDPRbxe67DNQ==
+  Package: https://www.npmjs.com/package/@google-automations/git-file-utils/v/3.2.2
+  Archive: https://registry.npmjs.org/@google-automations/git-file-utils/-/git-file-utils-3.2.2.tgz
+  Integrity: sha512-HdCimeY0rkhAhDJMCuS/gugq4K4/8ccH0r2eSxqscXpoCysimjWtLttxVw/LWogHJAUj8aWFwip1hTPGQrJu9Q==
 @iarna/toml@3.0.0 | development | ISC
   Lockfile path: node_modules/@iarna/toml
   Package: https://www.npmjs.com/package/@iarna/toml/v/3.0.0
@@ -2760,6 +2755,11 @@ frida@17.23.2 | runtime, optional | LGPL-2.0 WITH WxWindows-exception-3.1
   Package: https://www.npmjs.com/package/frida/v/17.23.2
   Archive: https://registry.npmjs.org/frida/-/frida-17.23.2.tgz
   Integrity: sha512-gRCmmTUFdEILyHRN1b66erRoXafwsfWTqXyoBBqkSCFX0Ue7Jhvs/KhA3JO0XrgITNlPd91QAGsFvWzh0mhVgg==
+minimatch@10.2.6 | runtime, optional | BlueOak-1.0.0
+  Lockfile path: node_modules/frida/node_modules/minimatch
+  Package: https://www.npmjs.com/package/minimatch/v/10.2.6
+  Archive: https://registry.npmjs.org/minimatch/-/minimatch-10.2.6.tgz
+  Integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==
 fs-constants@1.0.0 | runtime, optional | MIT
   Lockfile path: node_modules/fs-constants
   Package: https://www.npmjs.com/package/fs-constants/v/1.0.0
